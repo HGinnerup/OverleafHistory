@@ -1,6 +1,11 @@
 # Overleaf History: Back and Forward between files in Overleaf
 
 A userscript that makes the browser's Back and Forward buttons move between the files you have opened in an [Overleaf](https://www.overleaf.com) project.
+It was written in December 2022 for Overleaf's editor of that time, and has not been tested against later versions of the editor.
+
+![Diagram: clicking a file in Overleaf's file tree adds a browser history entry with the file's path after the #; pressing Back makes the script find that file in the tree and click it](docs/how-it-works.svg)
+
+The diagram above ([`docs/how-it-works.svg`](docs/how-it-works.svg)) shows how a click in the file tree becomes a step in the browser's history, and how Back opens that file again.
 
 ## Why
 

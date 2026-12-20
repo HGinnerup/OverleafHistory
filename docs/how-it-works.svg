@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<title>How Overleaf History works: a click in the file tree becomes a browser history entry; Back opens that file again</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/></marker></defs>
+<rect width="920" height="350" fill="#ffffff"/>
+<text x="30" y="32" font-size="16" font-weight="bold" fill="#1a202c">Opening a file</text>
+<rect x="30" y="44" width="264" height="96" rx="10" fill="#e8f3ec" stroke="#2f855a" stroke-width="2"/>
+<circle cx="48" cy="62" r="11" fill="#2f855a"/><text x="48" y="67" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="170.0" y="87.0" text-anchor="middle" fill="#1a202c" font-size="14">You click a file</text>
+<text x="170.0" y="107.0" text-anchor="middle" fill="#1a202c" font-size="14">in Overleaf's file tree</text>
+<line x1="298" y1="92.0" x2="324" y2="92.0" stroke="#4a5568" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="330" y="44" width="264" height="96" rx="10" fill="#e8f3ec" stroke="#2f855a" stroke-width="2"/>
+<circle cx="348" cy="62" r="11" fill="#2f855a"/><text x="348" y="67" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="470.0" y="77.0" text-anchor="middle" fill="#1a202c" font-size="14">The script reads the selected</text>
+<text x="470.0" y="97.0" text-anchor="middle" fill="#1a202c" font-size="14">file's path from the tree:</text>
+<text x="470.0" y="117.0" text-anchor="middle" fill="#1a202c" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5">chapters/intro.tex</text>
+<line x1="598" y1="92.0" x2="624" y2="92.0" stroke="#4a5568" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="630" y="44" width="264" height="96" rx="10" fill="#e8f3ec" stroke="#2f855a" stroke-width="2"/>
+<circle cx="648" cy="62" r="11" fill="#2f855a"/><text x="648" y="67" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="770.0" y="77.0" text-anchor="middle" fill="#1a202c" font-size="14">history.pushState adds an entry</text>
+<text x="770.0" y="97.0" text-anchor="middle" fill="#1a202c" font-size="14">to the browser's history:</text>
+<text x="770.0" y="117.0" text-anchor="middle" fill="#1a202c" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5">…/project/&lt;id&gt;#chapters/intro.tex</text>
+<text x="30" y="222" font-size="16" font-weight="bold" fill="#1a202c">Going back</text>
+<rect x="30" y="234" width="264" height="96" rx="10" fill="#e9eef8" stroke="#3c5a99" stroke-width="2"/>
+<circle cx="48" cy="252" r="11" fill="#3c5a99"/><text x="48" y="257" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="170.0" y="277.0" text-anchor="middle" fill="#1a202c" font-size="14">You press Back</text>
+<text x="170.0" y="297.0" text-anchor="middle" fill="#1a202c" font-size="14">(or Forward)</text>
+<line x1="298" y1="282.0" x2="324" y2="282.0" stroke="#4a5568" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="330" y="234" width="264" height="96" rx="10" fill="#e9eef8" stroke="#3c5a99" stroke-width="2"/>
+<circle cx="348" cy="252" r="11" fill="#3c5a99"/><text x="348" y="257" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="470.0" y="267.0" text-anchor="middle" fill="#1a202c" font-size="14">The browser fires popstate;</text>
+<text x="470.0" y="287.0" text-anchor="middle" fill="#1a202c" font-size="14">the script reads the path</text>
+<text x="470.0" y="307.0" text-anchor="middle" fill="#1a202c" font-size="14">after the #</text>
+<line x1="598" y1="282.0" x2="624" y2="282.0" stroke="#4a5568" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="630" y="234" width="264" height="96" rx="10" fill="#e9eef8" stroke="#3c5a99" stroke-width="2"/>
+<circle cx="648" cy="252" r="11" fill="#3c5a99"/><text x="648" y="257" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">6</text>
+<text x="770.0" y="267.0" text-anchor="middle" fill="#1a202c" font-size="14">It finds that file in the tree</text>
+<text x="770.0" y="287.0" text-anchor="middle" fill="#1a202c" font-size="14">and clicks it, with its own</text>
+<text x="770.0" y="307.0" text-anchor="middle" fill="#1a202c" font-size="14">click listener paused</text>
+<path d="M762.0,144 L762.0,170 L162.0,170 L162.0,228" fill="none" stroke="#a0aec0" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="500.0" y="192" text-anchor="middle" font-size="13" fill="#4a5568">each file you open is one step in the browser's history</text>
+</svg>
